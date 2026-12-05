@@ -199,6 +199,7 @@ async function handleLeaderboard(request, env) {
       <div class="live-badge"><div class="live-dot"></div> Live</div>
     </div>
     <p class="page-sub">Ranked by votes. Votes cost real money. Democracy.</p>
+    <p class="page-sub" style="margin-top:-.25rem">Donated to the EFF so far: <strong>$35</strong> (December 2026).</p>
     <div class="nominee-list">${cards}</div>
     <div class="bottom-cta">
       <p>Don't see your nominee? Put them on the board.</p>
