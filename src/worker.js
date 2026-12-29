@@ -140,7 +140,7 @@ function pageShell({ title, nav, ticker = '', body, head = '' }) {
   ${nav}
   ${ticker}
   ${body}
-  <footer>© 2026 darthvader.mba · <a href="/terms" style="color:inherit">Terms</a></footer>
+  <footer>© 2026 darthvader.mba · <a href="/terms" style="color:inherit">Terms</a> · Built by <a href="https://alanhalley.com/" style="color:inherit">Alan Halley</a></footer>
 </body></html>`;
 }
 
